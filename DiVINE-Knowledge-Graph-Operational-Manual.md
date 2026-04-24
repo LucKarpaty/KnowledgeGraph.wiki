@@ -1,5 +1,4 @@
-# DiVINE Knowledge Graph Operational Manual
-## Operationalizing Digitalization Through Structured Knowledge
+Operationalizing Digitalization Through Structured Knowledge
 
 **Version:** 1.0  
 **Date:** April 2026  
@@ -8,7 +7,7 @@
 
 ---
 
-## Executive Overview
+# Executive Overview
 
 This manual establishes the operating procedures for maintaining the **DiVINE Knowledge Graph (KG)** in WebProtégé. The KG is not a repository for completed analysis—it is a **living system** for capturing, structuring, and linking the complexity of digital innovation and value transformation across our research domains.
 
